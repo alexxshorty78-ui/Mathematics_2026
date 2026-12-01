@@ -1,4 +1,6 @@
-### Exercise 7. Identity Matrix, Zero Matrix, and Powers
+# Exercise 7. Identity Matrix, Zero Matrix, and Powers
+
+## Question
 
 For
 
@@ -20,7 +22,7 @@ Explain the roles of the matrices $I$ and $0$, and describe the pattern you obse
 
 > **Why this exercise:** organizes the roles of neutral elements and reveals regularity in successive powers of a matrix.
 
-#### Solution
+## Solution
 
 Here $I$ and $0$ denote the $2\times2$ identity matrix and the $2\times2$ zero matrix:
 

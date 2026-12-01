@@ -1,4 +1,6 @@
-### Exercise 10. Columns of a Matrix Product
+# Exercise 10. Columns of a Matrix Product
+
+## Question
 
 Given
 
@@ -23,7 +25,7 @@ Denote the columns of $B$ by $b_1,b_2$.
 
 > **Why this exercise:** extends the interpretation of matrix-vector multiplication to a full product of two matrices instead of simply repeating another $Ax$ exercise.
 
-#### Solution
+## Solution
 
 The matrix $A$ is of size $2\times3$ and $B$ is of size $3\times2$. The inner dimensions agree, so $AB$ is defined and has size $2\times2$. The columns of $B$ are
 

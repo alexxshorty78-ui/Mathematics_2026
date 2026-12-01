@@ -1,4 +1,6 @@
-### Exercise 9. Composing Transformations
+# Exercise 9. Composing Transformations
+
+## Question
 
 Let
 
@@ -29,7 +31,7 @@ compute $RSx$ and $SRx$. Compare the results and explain geometrically why the o
 
 > **Why this exercise:** interprets matrix multiplication as composition of transformations.
 
-#### Solution
+## Solution
 
 The product $RSx$ means $R(Sx)$: the transformation $S$ is applied first, then $R$. Likewise $SRx$ means $S(Rx)$: first $R$, then $S$.
 

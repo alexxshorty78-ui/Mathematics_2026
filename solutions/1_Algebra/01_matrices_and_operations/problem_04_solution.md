@@ -1,4 +1,6 @@
-### Exercise 4. Matrix Multiplication and Noncommutativity
+# Exercise 4. Matrix Multiplication and Noncommutativity
+
+## Question
 
 For
 
@@ -18,7 +20,7 @@ compute $AB$ and $BA$. Is $AB=BA$? Use this example to explain what noncommutati
 
 > **Why this exercise:** shows one of the most important differences between matrix multiplication and multiplication of numbers.
 
-#### Solution
+## Solution
 
 Both matrices are of size $2\times2$, so both products $AB$ and $BA$ are defined and have size $2\times2$. The $(i,j)$ entry of a product is the sum of products of the entries in row $i$ of the first factor with the corresponding entries in column $j$ of the second factor.
 

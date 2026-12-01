@@ -1,4 +1,7 @@
-### Exercise 15. Associativity of Multiplication and Different Calculation Paths
+# Exercise 15. Associativity of Multiplication and Different Calculation Paths
+
+## Question
+
 Given
 
 $$
@@ -22,7 +25,7 @@ Compute $(AB)C$ and $A(BC)$. Compare the results and the number of intermediate 
 
 > **Why this exercise:** reinforces associativity by comparing two mathematically equivalent calculation paths.
 
-#### Solution
+## Solution
 
 **Compute $(AB)C$.** The intermediate product is
 

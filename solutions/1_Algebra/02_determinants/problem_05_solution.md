@@ -44,3 +44,4 @@ This operation also preserves the determinant. The resulting matrix is upper tri
 $$
 \det A=1\cdot(-3)\cdot(-7)=21.
 $$
+

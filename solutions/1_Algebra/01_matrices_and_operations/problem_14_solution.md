@@ -1,4 +1,7 @@
-### Exercise 14. Rotation Matrices
+# Exercise 14. Rotation Matrices
+
+## Question
+
 The matrix for a rotation through an angle $\theta$ is
 
 $$
@@ -19,7 +22,7 @@ Explain the result geometrically.
 
 > **Why this exercise:** shows the consistency between matrix algebra and the geometry of composing rotations.
 
-#### Solution
+## Solution
 
 Multiplication by rows and columns gives
 

@@ -1,4 +1,6 @@
-### Exercise 5. Matrix Times Vector
+# Exercise 5. Matrix Times Vector
+
+## Question
 
 Let
 
@@ -18,7 +20,7 @@ Compute $Ax$. Then express $Ax$ as a linear combination of the columns of $A$, w
 
 > **Why this exercise:** shows that multiplying a matrix by a vector can be understood as a linear combination of the matrix columns.
 
-#### Solution
+## Solution
 
 The matrix $A$ is of size $2\times2$ and the vector $x$ is of size $2\times1$. The inner dimensions agree, so $Ax$ is defined and has size $2\times1$.
 

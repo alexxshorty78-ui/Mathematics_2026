@@ -1,4 +1,6 @@
-### Exercise 3. When Can Matrices Be Multiplied?
+# Exercise 3. When Can Matrices Be Multiplied?
+
+## Question
 
 The matrix sizes are
 
@@ -16,7 +18,7 @@ determine whether they are defined. If so, state the size of the result. Justify
 
 > **Why this exercise:** forces an understanding of dimension compatibility before carrying out any calculation.
 
-#### Solution
+## Solution
 
 **Compatibility condition**
 

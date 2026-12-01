@@ -1,4 +1,6 @@
-### Exercise 8. Row Operations and Their Reversibility
+# Exercise 8. Row Operations and Their Reversibility
+
+## Question
 
 For
 
@@ -21,7 +23,7 @@ Write the matrix after each step. Then, for each of the three operations, state 
 
 > **Why this exercise:** prepares for elimination by showing that row operations are controlled and reversible transformations of a matrix.
 
-#### Solution
+## Solution
 
 **Step 1: $R_2\leftarrow R_2-2R_1$**
 

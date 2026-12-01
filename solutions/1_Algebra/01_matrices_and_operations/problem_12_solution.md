@@ -1,4 +1,7 @@
-### Exercise 12. Formula for a Matrix Power
+# Exercise 12. Formula for a Matrix Power
+
+## Question
+
 Let
 
 $$
@@ -13,7 +16,7 @@ Compute $A^2$, $A^3$, and $A^4$, and use them to formulate a conjecture for $A^n
 
 > **Why this exercise:** teaches how to recognize a pattern and formulate a generalization from several computations.
 
-#### Solution
+## Solution
 
 Successive multiplication on the right by $A$ gives
 

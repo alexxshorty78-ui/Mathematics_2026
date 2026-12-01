@@ -45,3 +45,4 @@ Expanding along the first row verifies the prediction:
 $$
 \det B=-3(1\cdot1-0\cdot2)+1(1\cdot1-2\cdot2)=-3-3=-6.
 $$
+

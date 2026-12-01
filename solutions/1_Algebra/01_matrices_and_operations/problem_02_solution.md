@@ -1,4 +1,6 @@
-### Exercise 2. Addition and Scalar Multiplication
+# Exercise 2. Addition and Scalar Multiplication
+
+## Question
 
 For
 
@@ -24,7 +26,7 @@ Explain why matrix addition is possible only for matrices of the same size.
 
 > **Why this exercise:** reinforces entry-by-entry operations and the importance of compatible dimensions.
 
-#### Solution
+## Solution
 
 **Sum $A+B$**
 

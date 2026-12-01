@@ -1,4 +1,6 @@
-### Exercise 6. Transpose
+# Exercise 6. Transpose
+
+## Question
 
 For
 
@@ -23,7 +25,7 @@ $$
 
 > **Why this exercise:** teaches transposition and an important property that reverses the order of factors.
 
-#### Solution
+## Solution
 
 The transpose of a matrix is obtained by writing its rows as columns. The matrix $A$ is of size $2\times3$, so $A^T$ is of size $3\times2$. The matrix $B$ is of size $3\times2$, so $B^T$ is of size $2\times3$.
 

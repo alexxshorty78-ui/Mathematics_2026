@@ -1,4 +1,7 @@
-### Exercise 13. A Recurrence Written in Matrix Form
+# Exercise 13. A Recurrence Written in Matrix Form
+
+## Question
+
 Let
 
 $$
@@ -29,7 +32,7 @@ and explain how this multiplication performs one recurrence step: it creates the
 
 > **Why this exercise:** shows the connection between matrix powers and a simple numerical recurrence.
 
-#### Solution
+## Solution
 
 Successive multiplication by $F$ gives
 

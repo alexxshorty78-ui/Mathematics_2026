@@ -1,4 +1,7 @@
-### Exercise 11. When Do Matrices Commute?
+# Exercise 11. When Do Matrices Commute?
+
+## Question
+
 Given
 
 $$
@@ -17,7 +20,7 @@ Find the conditions on $a,b,c,d$ under which $AB=BA$. Describe the general form 
 
 > **Why this exercise:** deepens the idea of noncommutativity by finding the conditions under which commutativity does hold.
 
-#### Solution
+## Solution
 
 Multiplication by rows and columns gives
 
